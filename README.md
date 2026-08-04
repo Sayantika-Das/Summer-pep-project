@@ -1,3 +1,4 @@
+
 # Recursive Brute Force Simulator
 
 A visual, educational simulator that cracks a user-supplied target password using **nothing but recursion and backtracking**. Watch the recursion stack grow frame by frame, see every wrong branch get cut in real time, and compare two classic search strategies — side by side in a dark, glassy UI built with React, TypeScript, Tailwind CSS and Vite.
@@ -133,3 +134,5 @@ npm run lint       # run oxlint
 ## 📄 License
 
 MIT
+
+
