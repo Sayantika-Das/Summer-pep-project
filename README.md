@@ -1,6 +1,9 @@
 
 # Recursive Brute Force Simulator
 
+<img width="1070" height="907" alt="image" src="https://github.com/user-attachments/assets/61dc05a0-62a7-4909-8574-7760080d7623" />
+
+
 A visual, educational simulator that cracks a user-supplied target password using **nothing but recursion and backtracking**. Watch the recursion stack grow frame by frame, see every wrong branch get cut in real time, and compare two classic search strategies — side by side in a dark, glassy UI built with React, TypeScript, Tailwind CSS and Vite.
 
 > ⚠️ **Educational tool only.** This is an algorithm visualization — the "target" is a string you type yourself. Nothing is actually attacked.
