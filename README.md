@@ -30,7 +30,7 @@ A visual, educational simulator that cracks a user-supplied target password usin
 
 ```bash
 # clone the repository
-git clone https://github.com/sayakr428/Brute-Force-simulator-.git
+git clone https://github.com/Sayantika-Das/Summer-pep-project.git
 cd Brute-Force-simulator-
 
 # install dependencies
